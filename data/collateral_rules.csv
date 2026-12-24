@@ -1,0 +1,11 @@
+collateral_type,required_pct,reduces_limit_use,rule
+US_GOVT,1.00,Y,223.14(b)(1)(i) and 223.42(c)
+EARMARKED_DEPOSIT,1.00,Y,223.14(b)(1)(i) and 223.42(c)
+STATE_MUNI,1.10,N,223.14(b)(1)(ii)
+OTHER_DEBT,1.20,N,223.14(b)(1)(iii)
+STOCK_LEASE_PROPERTY,1.30,N,223.14(b)(1)(iv)
+AFFILIATE_SECURITY,,N,223.14(c) not eligible
+LOW_QUALITY_ASSET,,N,223.14(c) not eligible
+BANK_OWN_SECURITY,,N,223.14(c) not eligible
+INTANGIBLE_ASSET,,N,223.14(c) not eligible
+GUARANTEE_OR_LC,,N,223.14(c) not eligible

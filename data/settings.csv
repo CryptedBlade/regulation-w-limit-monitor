@@ -1,0 +1,6 @@
+name,value,note
+single_affiliate_limit,0.10,223.11
+all_affiliates_limit,0.20,223.12
+warning_level,0.80,Own choice: warn at 80% of a limit. Not in the regulation
+collateral_max_age_days,30,Own choice: collateral prices older than this are flagged. Not in the regulation
+recon_tolerance,0.005,Own choice: smaller differences are treated as rounding

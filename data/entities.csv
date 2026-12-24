@@ -1,0 +1,12 @@
+entity_id,entity_name,kind
+E01,Sample Securities LLC,AFFILIATE
+E02,Sample Asset Management Inc,AFFILIATE
+E03,Sample Leasing Corp,AFFILIATE
+E04,Sample Real Estate Finance LLC,AFFILIATE
+E05,Sample Underwriting Inc,FINANCIAL_SUBSIDIARY
+E06,Sample Savings Bank,SISTER_BANK
+E07,Sample International Bank,AFFILIATE
+E08,Sample Card Services Inc,OPERATING_SUBSIDIARY
+X01,Outside Customer 1,OUTSIDE
+X02,Outside Customer 2,OUTSIDE
+X03,Outside Customer 3,OUTSIDE

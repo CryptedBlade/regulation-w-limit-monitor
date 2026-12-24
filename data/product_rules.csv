@@ -1,0 +1,13 @@
+product,counts_toward_limits,needs_collateral,needs_market_terms,rule
+LOAN,Y,Y,Y,223.3(h)(1) credit to an affiliate; valued under 223.21
+CREDIT_LINE,Y,Y,Y,223.21 full agreed amount counts even if undrawn; 223.14(f) collateral on the drawn part
+REPO,Y,Y,Y,12 USC 371c(b)(7)(A) purchase with an agreement to sell back is credit
+GUARANTEE,Y,Y,Y,223.3(h)(5) guarantee on behalf of an affiliate
+LETTER_OF_CREDIT,Y,Y,Y,223.3(h)(5) letter of credit on behalf of an affiliate
+INTRADAY,Y,Y,Y,223.42(l) exempt if repaid by the end of the day; any end-of-day balance counts
+DERIVATIVE,Y,Y,Y,12 USC 371c(b)(7)(G) credit exposure on a derivative
+ASSET_PURCHASE,Y,N,Y,223.3(h)(3) asset bought from an affiliate; valued under 223.22
+AFFILIATE_SHARES,Y,N,Y,223.3(h)(2) shares issued by an affiliate; higher of cost and carrying value under 223.23
+DEPOSIT,N,N,N,223.42(a) ordinary working balance at an affiliated bank is exempt
+SERVICE_FEE,N,N,Y,223.52(a) payment to an affiliate; market terms only
+ASSET_SALE,N,N,Y,223.52(a) asset sold to an affiliate; market terms only
