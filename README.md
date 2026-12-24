@@ -302,4 +302,4 @@ New to this? Start with [docs/guide.md](docs/guide.md). It also has SQL queries 
 **Harshvardhan Singh**
 B.Tech, Electronics & Computer Engineering
 
-[GitHub](https://github.com/CryptedBlade) · [LinkedIn](https://linkedin.com/in/harshhhhhh) · [Portfolio](https://harshhhhhdata.lovable.app)
+[GitHub](https://github.com/CryptedBlade) · [LinkedIn](https://linkedin.com/in/harshhhhhh) · [Portfolio](https://harshhhhhdata.pages.dev)
